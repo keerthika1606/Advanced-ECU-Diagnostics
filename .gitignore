@@ -1,0 +1,8 @@
+*.asv
+*.m~
+*.slxc
+slprj/
+codegen/
+*.log
+*.tmp
+*.autosave
