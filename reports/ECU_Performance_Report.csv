@@ -1,0 +1,10 @@
+metricNames,metricValues
+Precision_Percent,100
+Recall_Percent,100
+F1_Score_Percent,100
+Fault_Coverage_Percent,100
+True_Positives,3
+False_Positives,0
+False_Negatives,0
+Average_Detection_Latency_Seconds,0.333333333333333
+Maximum_Detection_Latency_Seconds,1

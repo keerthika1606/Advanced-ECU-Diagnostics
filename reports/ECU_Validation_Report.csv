@@ -1,0 +1,10 @@
+TestName,Passed,Details
+Channel Count,1,Expected 16 channels
+Sample Count,1,Expected 3000 samples
+Healthy Signal Integrity,1,No invalid sensor measurements
+Sensor Drift Injection,1,Gradual deviation verified
+Short Circuit to Ground,1,Zero voltage verified
+Stuck-at Fault,1,Constant output verified
+Simultaneous Fault Detection,1,Three simultaneous faults detected
+Fault Classification,1,Expected fault types identified
+DTC Generation,1,All detected faults have DTCs
