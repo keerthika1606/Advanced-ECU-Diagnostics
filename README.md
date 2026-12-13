@@ -1432,18 +1432,17 @@ These limitations define the current scope of the project and provide opportunit
 
 # 18. Future Improvements
 
-Potential extensions include:
+## 10. Future Improvements
 
-1. Simulink-based vehicle and ECU modelling.
-2. Stateflow-based diagnostic state machines.
-3. CAN communication simulation.
-4. Diagnostic communication protocol implementation.
-5. Model-based fault detection.
-6. More advanced residual analysis.
-7. Expanded automated fault test coverage.
-8. Hardware-in-the-loop validation.
-9. Physical sensor and microcontroller integration.
+Although the current platform demonstrates multi-channel ECU simulation, fault injection, automated diagnostics, and performance evaluation, several enhancements can further improve its capabilities.
 
+- **Advanced Fault Detection:** Incorporate machine learning and anomaly detection techniques to identify complex sensor faults beyond fixed-threshold methods.
+- **Real-Time Hardware Integration:** Extend the simulation to communicate with physical microcontrollers such as STM32 and Arduino for hardware-based validation.
+- **Automotive Communication Protocols:** Integrate CAN and CAN FD communication to simulate realistic ECU message exchange.
+- **Model-Based Testing:** Expand the validation framework with Simulink Test and fault simulation scenarios for more comprehensive system-level testing.
+- **Advanced Vehicle Dynamics:** Improve the vehicle model by incorporating transmission dynamics, wheel-slip behavior, and more realistic engine-to-wheel coupling.
+- **Enhanced Diagnostic Coverage:** Expand automated testing to cover all supported fault types, fault combinations, and recovery scenarios.
+- **Data Logging and Reporting:** Add automated diagnostic report generation, historical fault tracking, and exportable test summaries.
 ---
 
 # 19. Conclusion
