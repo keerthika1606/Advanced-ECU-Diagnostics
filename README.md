@@ -1432,7 +1432,7 @@ These limitations define the current scope of the project and provide opportunit
 
 # 18. Future Improvements
 
-## 10. Future Improvements
+
 
 Although the current platform demonstrates multi-channel ECU simulation, fault injection, automated diagnostics, and performance evaluation, several enhancements can further improve its capabilities.
 
